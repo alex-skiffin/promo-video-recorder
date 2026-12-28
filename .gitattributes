@@ -1,0 +1,7 @@
+# Windows-лаунчер должен оставаться в CRLF (cmd.exe капризен к LF в .bat)
+*.bat text eol=crlf
+*.sh  text eol=lf
+
+# бинарные
+*.mp4 binary
+*.png binary

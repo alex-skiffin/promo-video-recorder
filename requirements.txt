@@ -1,0 +1,7 @@
+# MCP-сервер генерации видео (нужен Python >= 3.10).
+# mcp 2.x: FastMCP переименован в MCPServer, используется streamable-HTTP.
+mcp>=2.0,<3
+# Playwright управляет Chrome (на целевой машине уже установлен — pip
+# пропустит, если версия подходит; браузеры не качаются: используется
+# системный Chrome через executable_path).
+playwright

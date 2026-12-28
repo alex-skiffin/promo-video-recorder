@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# артефакты сервера
+video_outputs/
+tests/_smoke_out/
+*.log
+*.pid
+
+# ОС / редакторы
+.DS_Store
+.idea/
+.vscode/
